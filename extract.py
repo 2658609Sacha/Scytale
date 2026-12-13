@@ -1,13 +1,16 @@
 "extract raw pull review data from GitHub. From the home-assistant/core repo"
+from __future__ import annotations
 
 import json
 import logging
 import time
 from pathlib import Path
+from urllib.parse import quote
 
 import requests
 
 BASE_URL = "https://api.github.com"
+REQUEST_TIMEOUT = 30
 log = logging.getLogger(__name__)
 
 def build_session(token: str) -> requests.Session:
