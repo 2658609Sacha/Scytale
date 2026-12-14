@@ -1,0 +1,145 @@
+[
+  {
+    "pr_number": 198146,
+    "pr_title": "Bump dwdwfsapi to v1.2.1",
+    "author": "stephan192",
+    "merge_date": "2026-12-13T23:19:27Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "TheJulianJES",
+          "zigpy-review-bot"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198113,
+    "pr_title": "Bump pysmarty2 to 0.10.4",
+    "author": "martinssipenko",
+    "merge_date": "2026-12-13T23:17:59Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "TheJulianJES",
+          "zigpy-review-bot"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198103,
+    "pr_title": "Bump pydaikin to 2.24.3",
+    "author": "fredrike",
+    "merge_date": "2026-12-13T19:35:31Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "TheJulianJES",
+          "zigpy-review-bot"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198091,
+    "pr_title": "Add henningkerstan as EnOcean codeowner",
+    "author": "henningkerstan",
+    "merge_date": "2026-12-13T12:00:34Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198089,
+    "pr_title": "Fix CI",
+    "author": "silamon",
+    "merge_date": "2026-12-13T11:21:34Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "CoMPaTech"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  }
+]

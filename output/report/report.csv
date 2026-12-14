@@ -1,0 +1,6 @@
+﻿pr_number,pr_title,author,merge_date,CR_Passed,CHECKS_PASSED
+198146,Bump dwdwfsapi to v1.2.1,stephan192,2026-12-13T23:19:27Z,True,True
+198113,Bump pysmarty2 to 0.10.4,martinssipenko,2026-12-13T23:17:59Z,True,True
+198103,Bump pydaikin to 2.24.3,fredrike,2026-12-13T19:35:31Z,True,True
+198091,Add henningkerstan as EnOcean codeowner,henningkerstan,2026-12-13T12:00:34Z,True,True
+198089,Fix CI,silamon,2026-12-13T11:21:34Z,True,True
