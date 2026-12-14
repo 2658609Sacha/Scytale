@@ -38,8 +38,8 @@ By default it analyses `home-assistant/core`. The output is a CSV report.
 ## 2. Get the code
 
 ```bash
-git clone https://github.com/<your-username>/<this-repo>.git
-cd <this-repo>
+git clone https://github.com/2658609Sacha/Scytale.git
+cd Scytale
 ```
 
 ## 3. Create a GitHub personal access token (PAT)
