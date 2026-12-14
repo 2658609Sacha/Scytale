@@ -1,4 +1,3 @@
-"extract raw pull review data from GitHub. From the home-assistant/core repo"
 from __future__ import annotations
 
 import json
@@ -9,10 +8,16 @@ from urllib.parse import quote
 
 import requests
 
+from utils import save_json
+
 BASE_URL = "https://api.github.com"
-REQUEST_TIMEOUT = 30
+REQUEST_TIMEOUT = 30  # seconds
 log = logging.getLogger(__name__)
 
+
+# --------------------------------------------------------------------------- #
+# Plumbing
+# --------------------------------------------------------------------------- #
 def build_session(token: str) -> requests.Session:
     session = requests.Session()
     session.headers.update({
@@ -22,12 +27,14 @@ def build_session(token: str) -> requests.Session:
     })
     return session
 
-def save_json(data, path: Path) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
+def get_with_retry(session: requests.Session, url: str, params: dict | None = None,
+                   max_retries: int = 3) -> requests.Response:
+    """Single place for every GET: handles rate limits, transient errors and 404s.
 
-def get_with_retry(session: requests.Session, url: str, params: dict | None = None, max_retries: int = 3) -> requests.Response:
+    Returns the response for any 2xx or 404 (the caller decides what a 404 means).
+    Raises requests.HTTPError for other failures once retries are exhausted.
+    """
     for attempt in range(1, max_retries + 1):
         is_last_attempt = attempt == max_retries
 
@@ -45,16 +52,16 @@ def get_with_retry(session: requests.Session, url: str, params: dict | None = No
         # Rate limiting. 403 is also used for genuine permission errors, so only
         # treat it as a rate limit if the headers say so.
         if resp.status_code in (403, 429):
-            retry_after = resp.headers.get("Retry-After")  
+            retry_after = resp.headers.get("Retry-After")  # secondary rate limit
             remaining = resp.headers.get("X-RateLimit-Remaining")
-            reset = resp.headers.get("X-RateLimit-Reset")  
+            reset = resp.headers.get("X-RateLimit-Reset")  # Unix timestamp
 
             if retry_after:
                 wait = int(retry_after) + 1
             elif remaining == "0" and reset:
                 wait = max(int(reset) - time.time(), 0) + 1
             else:
-                resp.raise_for_status()  # this means its not a rate limit issue but a permission issue, something my PAT can't access so don't even try
+                resp.raise_for_status()  # a real permission problem, don't retry
 
             if is_last_attempt:
                 resp.raise_for_status()
@@ -71,7 +78,7 @@ def get_with_retry(session: requests.Session, url: str, params: dict | None = No
             time.sleep(wait)
             continue
 
-        # 404, meaning literally any other error.
+        # 404 is returned to the caller; anything else unexpected raises.
         if resp.status_code == 404:
             return resp
         resp.raise_for_status()
@@ -80,8 +87,13 @@ def get_with_retry(session: requests.Session, url: str, params: dict | None = No
     raise RuntimeError(f"Exhausted retries for {url}")  # defensive, should be unreachable
 
 
-def paginate(session: requests.Session, url: str, params: dict | None = None, items_key: str | None = None):
-    """Yield items across all pages."""
+def paginate(session: requests.Session, url: str, params: dict | None = None,
+             items_key: str | None = None):
+    """Yield items across all pages.
+
+    items_key: some endpoints (e.g. check-runs) wrap the list in an object,
+    like {"total_count": 3, "check_runs": [...]}. Pass the key name for those.
+    """
     params = {**(params or {}), "per_page": 100}
     while url:
         resp = get_with_retry(session, url, params=params)
@@ -97,6 +109,7 @@ def paginate(session: requests.Session, url: str, params: dict | None = None, it
 
 
 def get_rate_limit_remaining(session: requests.Session) -> str:
+    """The /rate_limit endpoint doesn't count against your quota."""
     try:
         resp = get_with_retry(session, f"{BASE_URL}/rate_limit")
         return str(resp.json()["resources"]["core"]["remaining"])
@@ -108,7 +121,7 @@ def get_rate_limit_remaining(session: requests.Session) -> str:
 # Fetchers
 # --------------------------------------------------------------------------- #
 def fetch_merged_prs(session, owner: str, repo: str, max_prs: int) -> list[dict]:
-    """Return up to max_prs merged PRs"""
+    """Return up to max_prs merged PRs (no particular recency guarantee)."""
     url = f"{BASE_URL}/repos/{owner}/{repo}/pulls"
     params = {"state": "closed"}
 
@@ -141,7 +154,6 @@ def fetch_commit_status(session, owner: str, repo: str, sha: str) -> dict:
     return {} if resp.status_code == 404 else resp.json()
 
 
-
 def fetch_required_checks(session, owner: str, repo: str, branch: str) -> dict | None:
     """Discover which status checks are *required* on a branch, via repository rulesets.
 
@@ -169,6 +181,7 @@ def fetch_required_checks(session, owner: str, repo: str, branch: str) -> dict |
     log.warning("Required checks could not be determined for branch '%s'", branch)
     return None
 
+
 # --------------------------------------------------------------------------- #
 # Orchestration
 # --------------------------------------------------------------------------- #
@@ -182,7 +195,7 @@ def run_extract(token: str, owner: str, repo: str, max_prs: int, out_dir: Path) 
 
     out_dir = Path(out_dir)
     extract_dir = out_dir / "extract"
-    pr_dir = extract_dir / "prs"
+    pr_dir = extract_dir / "prs" / f"{owner}_{repo}"  # one folder per repository, so PR numbers can't collide
     session = build_session(token)
 
     merged_prs = fetch_merged_prs(session, owner, repo, max_prs)
@@ -227,5 +240,6 @@ def run_extract(token: str, owner: str, repo: str, max_prs: int, out_dir: Path) 
                      i, len(merged_prs), get_rate_limit_remaining(session))
 
     save_json(failed, extract_dir / "failed_prs.json")
+    save_json(records, extract_dir / "extract.json")  # combined output of this step
     log.info("Extract finished: %d PRs ok, %d failed", len(records), len(failed))
     return records
