@@ -15,7 +15,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Extract merged PR data from GitHub.")
     parser.add_argument("--owner", default="home-assistant", help="GitHub organisation or user")
     parser.add_argument("--repo", default="core", help="Repository name")
-    parser.add_argument("--max-prs", type=int, default=200, help="Maximum merged PRs to fetch")
+    parser.add_argument("--max-prs", type=int, default=50, help="Maximum merged PRs to fetch")
     parser.add_argument("--output-dir", default="output", help="Folder for step outputs")
     return parser.parse_args()
 
