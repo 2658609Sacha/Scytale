@@ -1,6 +1,101 @@
 ﻿pr_number,pr_title,author,merge_date,CR_Passed,CHECKS_PASSED
+198136,Bump bluetooth deps,bdraco,2026-12-14T00:15:43Z,True,True
 198146,Bump dwdwfsapi to v1.2.1,stephan192,2026-12-13T23:19:27Z,True,True
 198113,Bump pysmarty2 to 0.10.4,martinssipenko,2026-12-13T23:17:59Z,True,True
 198103,Bump pydaikin to 2.24.3,fredrike,2026-12-13T19:35:31Z,True,True
 198091,Add henningkerstan as EnOcean codeowner,henningkerstan,2026-12-13T12:00:34Z,True,True
 198089,Fix CI,silamon,2026-12-13T11:21:34Z,True,True
+198085,Bump sofar-modbus to 0.33.1,darkrain-nl,2026-12-13T11:21:14Z,True,True
+198086,Revert the apt cache action update to v2.0.3,darkrain-nl,2026-12-13T11:10:57Z,True,True
+197933,Add OpenAI GPT-6.3 Astra support,Shulyaka,2026-12-13T09:20:51Z,True,True
+197921,Bump pykodi to 0.8.0,olympia,2026-12-13T09:13:03Z,True,True
+197925,Update dsmr-parser to 1.12.0,webmake,2026-12-13T09:04:17Z,True,True
+197942,Update SQLAlchemy to 2.1.10,renovate[bot],2026-12-13T09:03:41Z,True,True
+197943,Update xmltodict to 1.0.6,renovate[bot],2026-12-13T09:03:19Z,True,True
+197954,Update PyGithub to 2.11.0,renovate[bot],2026-12-13T09:03:09Z,True,True
+198014,Bump ring-doorbell to 0.11.1 for push registration recovery,balloob,2026-12-13T09:02:48Z,True,True
+198022,Bump arcam-fmj to 3.3.0,elupus,2026-12-13T09:02:21Z,True,True
+198051,Bump habluetooth to 8.0.0 and bluetooth-auto-recovery to 1.7.0,bdraco,2026-12-13T09:01:37Z,True,True
+198060,Update types-pexpect to 4.9.0.20261205,renovate[bot],2026-12-13T09:00:32Z,True,True
+198068,Bump pyomie to 1.2.2,luuuis,2026-12-13T09:00:16Z,True,True
+198071,Set quality scale to platinum in iZone,Swamp-Ig,2026-12-13T08:58:49Z,True,True
+197935,Bump pyicloud to 2026.12.0,timlaing,2026-12-13T08:53:30Z,True,True
+198061,Bump togrill-bluetooth to 0.11.0,elupus,2026-12-13T06:55:22Z,True,True
+198001,Add water heater platform to La Marzocco,zweckj,2026-12-13T06:43:10Z,True,True
+198048,Bump aiowebostv to 2.0.3,thecode,2026-12-13T05:42:20Z,True,True
+198038,Bump yeelight to 0.7.17,dbuezas,2026-12-12T23:07:10Z,True,True
+197949,Add Live voice agent support to Google Assistant SDK,tronikos,2026-12-12T21:26:32Z,True,True
+198021,Bump voip-utils to 0.7.0,balloob,2026-12-12T21:14:37Z,True,True
+198000,Reconnect a silent Sofar link,darkrain-nl,2026-12-12T21:07:47Z,True,True
+198031,Move the audio converter from tts to ffmpeg,balloob,2026-12-12T20:42:19Z,True,True
+198010,Bump volvocarsapi to v0.7.0,thomasddn,2026-12-12T20:31:35Z,True,True
+198029,Report colorloop effect for SmartTub lights in color wheel mode,mdz,2026-12-12T20:23:57Z,True,True
+197941,Bump meteoalarmapi to 0.11.0,mastermc0,2026-12-12T16:13:57Z,True,True
+197957,Bump gassist-text to 0.2.1,tronikos,2026-12-12T15:14:19Z,True,True
+197987,Bump aioipp to 0.22.2,brianegge,2026-12-12T15:13:38Z,True,True
+197992,Bump imgw-pib to 3.0.0,bieniu,2026-12-12T15:12:50Z,True,True
+197993,Bump aiotractive to 2.1.2,bieniu,2026-12-12T15:12:24Z,True,True
+197994,Bump sofar-modbus to 0.33.0,darkrain-nl,2026-12-12T15:12:06Z,True,True
+197964,Use selected firmware channel from SMLIGHT SLZB-OS,tl-sl,2026-12-12T15:10:46Z,True,True
+197916,Bump pybalboa to 1.3.0,natekspencer,2026-12-12T15:09:53Z,True,True
+197923,Fix inverted UniFi client Blocked switch,giuliodali,2026-12-12T14:42:46Z,True,True
+197932,Remove import flow from `smtp` integration,tr4nt0r,2026-12-12T09:58:39Z,True,True
+197948,Explain Bluetooth proxy in Shelly options flow,thecode,2026-12-12T07:00:12Z,True,True
+197931,Fix ViCare sensor snapshot for disabled PV string voltage sensors,mib1185,2026-12-12T00:04:22Z,True,True
+197899,Bump deebot-cleint to 18.9.0,edenhaus,2026-12-11T18:00:00Z,True,True
+197898,Bump reolink_aio to 0.23.4,starkillerOG,2026-12-11T17:59:17Z,True,True
+197897,Bump pybalboa to 1.2.0,natekspencer,2026-12-11T17:59:10Z,True,True
+197896,Bump pyoverkiz to 2.3.4,BookCatKid,2026-12-11T17:57:57Z,True,True
+197885,Bump aiowebostv to 2.0.2,thecode,2026-12-11T17:57:13Z,True,True
+197870,Bump aiovodafone to 3.3.15,chemelli74,2026-12-11T17:56:28Z,True,True
+197869,Bump aiocomelit to 3.0.3,chemelli74,2026-12-11T17:56:11Z,True,True
+197867,Bump aiovitesy to 1.4.10,chemelli74,2026-12-11T17:55:47Z,True,True
+197866,Bump aiohpprinter to 3.9.1,chemelli74,2026-12-11T17:55:14Z,True,True
+197865,Bump aioamazondevices to 18.2.1,chemelli74,2026-12-11T17:54:47Z,True,True
+197860,Bump energyid-webhooks to 0.0.18,Molier,2026-12-11T17:53:39Z,True,True
+197842,Bump accuweather to 6.0.0,bieniu,2026-12-11T17:53:06Z,True,True
+197820,Update types stubs,renovate[bot],2026-12-11T17:52:00Z,True,True
+197809,Update httpx2 to 2.18.0,renovate[bot],2026-12-11T17:51:44Z,True,True
+197808,Update astral-sh/setup-uv action to v10.4.2,renovate[bot],2026-12-11T17:48:53Z,True,True
+197788,Bump asyncsleepiq to v1.9.2,kbickar,2026-12-11T17:47:47Z,True,True
+197905,Update pnpm to 12.27.0,renovate[bot],2026-12-11T17:42:34Z,True,True
+197904,Update uv to 0.13.13,renovate[bot],2026-12-11T17:42:25Z,True,True
+197893,Bump frontend to 20261125.6,bramkragten,2026-12-11T17:19:12Z,True,True
+197891,Bump aioshelly to 14.8.1,thecode,2026-12-11T15:46:47Z,True,True
+197850,Fix devolo Home Network update test using deprecated constant,thecode,2026-12-11T12:04:30Z,True,True
+197834,Bump pysma to 1.1.16,erwindouna,2026-12-11T11:00:03Z,True,True
+197817,Bump wiim to 0.4.2,Linkplay2020,2026-12-11T10:56:07Z,True,True
+197825,Bump pyimouapi to 1.4.6,Imou-OpenPlatform,2026-12-11T07:45:05Z,True,True
+197755,Fix Portainer update without container data,erwindouna,2026-12-11T07:44:46Z,True,True
+197805,Start Dexcom reauth on account error during data update,twiesing,2026-12-11T07:44:24Z,True,True
+197803,Fix capitalization of Gamerscore in Xbox integration,tr4nt0r,2026-12-11T07:22:06Z,True,True
+197753,Remove the internal ai_task constants instead of deprecating them,epenet,2026-12-11T07:19:28Z,True,True
+197770,Deprecate the old weather constants,epenet,2026-12-11T07:15:34Z,True,True
+197769,Deprecate the old water_heater constants,epenet,2026-12-11T07:15:28Z,True,True
+197768,Deprecate the old valve constants,epenet,2026-12-11T07:15:22Z,True,True
+197749,Deprecate the old switch constants,epenet,2026-12-11T06:43:14Z,True,True
+197754,Remove the internal conversation constants instead of deprecating them,epenet,2026-12-11T06:42:58Z,True,True
+197797,Bump aioswitcher to 6.8.1,thecode,2026-12-11T06:41:07Z,True,True
+197759,Deprecate the old todo constants,epenet,2026-12-11T06:04:33Z,True,True
+197813,Bump hass-nabucasa to 2.10.0,balloobbot,2026-12-11T02:12:10Z,True,True
+197794,Bump mill-local to 0.8.1,joostlek,2026-12-10T22:10:20Z,True,True
+197773,Create UniFi port link speed sensors for ports without a link,tkadauke,2026-12-10T20:41:43Z,True,True
+197778,2026.12.2,frenck,2026-12-10T20:27:07Z,True,True
+197771,Deprecate the old zone constants,epenet,2026-12-10T20:16:51Z,True,True
+197762,Deprecate the old vacuum constants,epenet,2026-12-10T20:16:44Z,True,True
+197761,Deprecate the old update constants,epenet,2026-12-10T20:16:35Z,True,True
+197760,Deprecate the old tts constants,epenet,2026-12-10T20:16:26Z,True,True
+197758,Deprecate the old timer constants,epenet,2026-12-10T20:16:18Z,True,True
+197752,Deprecate the old time constants,epenet,2026-12-10T20:16:11Z,True,True
+197751,Deprecate the old text constants,epenet,2026-12-10T20:16:02Z,True,True
+197748,Deprecate the old siren constants,epenet,2026-12-10T20:15:55Z,True,True
+197747,Deprecate the old sensor constants,epenet,2026-12-10T20:15:48Z,True,True
+197772,Use meteorjson as a drop-in replacement for orjson,frenck,2026-12-10T19:08:31Z,True,True
+197743,Fix flaky ULID time test in test_core,balloobbot,2026-12-10T18:22:36Z,True,True
+197745,Fix LaCrosse sensors receiving readings from other receivers,emontnemery,2026-12-10T18:21:22Z,True,True
+197764,Bump aioamazondevices to 18.1.2,chemelli74,2026-12-10T18:17:21Z,True,True
+197742,Deprecate the old select and input_select constants,epenet,2026-12-10T17:18:03Z,True,True
+197741,Deprecate the old script constants,epenet,2026-12-10T17:17:53Z,True,True
+197740,Deprecate the old schedule constants,epenet,2026-12-10T17:17:46Z,True,True
+197739,Deprecate the old remote constants,epenet,2026-12-10T17:17:38Z,True,True
+197738,Deprecate the old person constants,epenet,2026-12-10T17:17:31Z,True,True

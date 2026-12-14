@@ -1,5 +1,34 @@
 [
   {
+    "pr_number": 198136,
+    "pr_title": "Bump bluetooth deps",
+    "author": "bdraco",
+    "merge_date": "2026-12-14T00:15:43Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "TheJulianJES",
+          "zigpy-review-bot"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
     "pr_number": 198146,
     "pr_title": "Bump dwdwfsapi to v1.2.1",
     "author": "stephan192",
@@ -126,6 +155,2654 @@
         "passed": true,
         "approved_by": [
           "CoMPaTech"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198085,
+    "pr_title": "Bump sofar-modbus to 0.33.1",
+    "author": "darkrain-nl",
+    "merge_date": "2026-12-13T11:21:14Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198086,
+    "pr_title": "Revert the apt cache action update to v2.0.3",
+    "author": "darkrain-nl",
+    "merge_date": "2026-12-13T11:10:57Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197933,
+    "pr_title": "Add OpenAI GPT-6.3 Astra support",
+    "author": "Shulyaka",
+    "merge_date": "2026-12-13T09:20:51Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197921,
+    "pr_title": "Bump pykodi to 0.8.0",
+    "author": "olympia",
+    "merge_date": "2026-12-13T09:13:03Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "kel-mo",
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197925,
+    "pr_title": "Update dsmr-parser to 1.12.0",
+    "author": "webmake",
+    "merge_date": "2026-12-13T09:04:17Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197942,
+    "pr_title": "Update SQLAlchemy to 2.1.10",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-13T09:03:41Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197943,
+    "pr_title": "Update xmltodict to 1.0.6",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-13T09:03:19Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "chemelli74"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197954,
+    "pr_title": "Update PyGithub to 2.11.0",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-13T09:03:09Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198014,
+    "pr_title": "Bump ring-doorbell to 0.11.1 for push registration recovery",
+    "author": "balloob",
+    "merge_date": "2026-12-13T09:02:48Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198022,
+    "pr_title": "Bump arcam-fmj to 3.3.0",
+    "author": "elupus",
+    "merge_date": "2026-12-13T09:02:21Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198051,
+    "pr_title": "Bump habluetooth to 8.0.0 and bluetooth-auto-recovery to 1.7.0",
+    "author": "bdraco",
+    "merge_date": "2026-12-13T09:01:37Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198060,
+    "pr_title": "Update types-pexpect to 4.9.0.20261205",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-13T09:00:32Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198068,
+    "pr_title": "Bump pyomie to 1.2.2",
+    "author": "luuuis",
+    "merge_date": "2026-12-13T09:00:16Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198071,
+    "pr_title": "Set quality scale to platinum in iZone",
+    "author": "Swamp-Ig",
+    "merge_date": "2026-12-13T08:58:49Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197935,
+    "pr_title": "Bump pyicloud to 2026.12.0",
+    "author": "timlaing",
+    "merge_date": "2026-12-13T08:53:30Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198061,
+    "pr_title": "Bump togrill-bluetooth to 0.11.0",
+    "author": "elupus",
+    "merge_date": "2026-12-13T06:55:22Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "zweckj"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198001,
+    "pr_title": "Add water heater platform to La Marzocco",
+    "author": "zweckj",
+    "merge_date": "2026-12-13T06:43:10Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "elupus"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198048,
+    "pr_title": "Bump aiowebostv to 2.0.3",
+    "author": "thecode",
+    "merge_date": "2026-12-13T05:42:20Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "bieniu",
+          "darkrain-nl"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198038,
+    "pr_title": "Bump yeelight to 0.7.17",
+    "author": "dbuezas",
+    "merge_date": "2026-12-12T23:07:10Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "bdraco"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197949,
+    "pr_title": "Add Live voice agent support to Google Assistant SDK",
+    "author": "tronikos",
+    "merge_date": "2026-12-12T21:26:32Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "balloob"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198021,
+    "pr_title": "Bump voip-utils to 0.7.0",
+    "author": "balloob",
+    "merge_date": "2026-12-12T21:14:37Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "synesthesiam"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198000,
+    "pr_title": "Reconnect a silent Sofar link",
+    "author": "darkrain-nl",
+    "merge_date": "2026-12-12T21:07:47Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "elupus"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198031,
+    "pr_title": "Move the audio converter from tts to ffmpeg",
+    "author": "balloob",
+    "merge_date": "2026-12-12T20:42:19Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "elupus"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198010,
+    "pr_title": "Bump volvocarsapi to v0.7.0",
+    "author": "thomasddn",
+    "merge_date": "2026-12-12T20:31:35Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "elupus"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 198029,
+    "pr_title": "Report colorloop effect for SmartTub lights in color wheel mode",
+    "author": "mdz",
+    "merge_date": "2026-12-12T20:23:57Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "elupus"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197941,
+    "pr_title": "Bump meteoalarmapi to 0.11.0",
+    "author": "mastermc0",
+    "merge_date": "2026-12-12T16:13:57Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "CoMPaTech",
+          "jjprz"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197957,
+    "pr_title": "Bump gassist-text to 0.2.1",
+    "author": "tronikos",
+    "merge_date": "2026-12-12T15:14:19Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197987,
+    "pr_title": "Bump aioipp to 0.22.2",
+    "author": "brianegge",
+    "merge_date": "2026-12-12T15:13:38Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197992,
+    "pr_title": "Bump imgw-pib to 3.0.0",
+    "author": "bieniu",
+    "merge_date": "2026-12-12T15:12:50Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197993,
+    "pr_title": "Bump aiotractive to 2.1.2",
+    "author": "bieniu",
+    "merge_date": "2026-12-12T15:12:24Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197994,
+    "pr_title": "Bump sofar-modbus to 0.33.0",
+    "author": "darkrain-nl",
+    "merge_date": "2026-12-12T15:12:06Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197964,
+    "pr_title": "Use selected firmware channel from SMLIGHT SLZB-OS",
+    "author": "tl-sl",
+    "merge_date": "2026-12-12T15:10:46Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197916,
+    "pr_title": "Bump pybalboa to 1.3.0",
+    "author": "natekspencer",
+    "merge_date": "2026-12-12T15:09:53Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197923,
+    "pr_title": "Fix inverted UniFi client Blocked switch",
+    "author": "giuliodali",
+    "merge_date": "2026-12-12T14:42:46Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "Kane610"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197932,
+    "pr_title": "Remove import flow from `smtp` integration",
+    "author": "tr4nt0r",
+    "merge_date": "2026-12-12T09:58:39Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "MartinHjelmare"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197948,
+    "pr_title": "Explain Bluetooth proxy in Shelly options flow",
+    "author": "thecode",
+    "merge_date": "2026-12-12T07:00:12Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "zweckj"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197931,
+    "pr_title": "Fix ViCare sensor snapshot for disabled PV string voltage sensors",
+    "author": "mib1185",
+    "merge_date": "2026-12-12T00:04:22Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "TheJulianJES"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197899,
+    "pr_title": "Bump deebot-cleint to 18.9.0",
+    "author": "edenhaus",
+    "merge_date": "2026-12-11T18:00:00Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "mib1185"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197898,
+    "pr_title": "Bump reolink_aio to 0.23.4",
+    "author": "starkillerOG",
+    "merge_date": "2026-12-11T17:59:17Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197897,
+    "pr_title": "Bump pybalboa to 1.2.0",
+    "author": "natekspencer",
+    "merge_date": "2026-12-11T17:59:10Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197896,
+    "pr_title": "Bump pyoverkiz to 2.3.4",
+    "author": "BookCatKid",
+    "merge_date": "2026-12-11T17:57:57Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197885,
+    "pr_title": "Bump aiowebostv to 2.0.2",
+    "author": "thecode",
+    "merge_date": "2026-12-11T17:57:13Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "darkrain-nl",
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197870,
+    "pr_title": "Bump aiovodafone to 3.3.15",
+    "author": "chemelli74",
+    "merge_date": "2026-12-11T17:56:28Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197869,
+    "pr_title": "Bump aiocomelit to 3.0.3",
+    "author": "chemelli74",
+    "merge_date": "2026-12-11T17:56:11Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197867,
+    "pr_title": "Bump aiovitesy to 1.4.10",
+    "author": "chemelli74",
+    "merge_date": "2026-12-11T17:55:47Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197866,
+    "pr_title": "Bump aiohpprinter to 3.9.1",
+    "author": "chemelli74",
+    "merge_date": "2026-12-11T17:55:14Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197865,
+    "pr_title": "Bump aioamazondevices to 18.2.1",
+    "author": "chemelli74",
+    "merge_date": "2026-12-11T17:54:47Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197860,
+    "pr_title": "Bump energyid-webhooks to 0.0.18",
+    "author": "Molier",
+    "merge_date": "2026-12-11T17:53:39Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon",
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197842,
+    "pr_title": "Bump accuweather to 6.0.0",
+    "author": "bieniu",
+    "merge_date": "2026-12-11T17:53:06Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197820,
+    "pr_title": "Update types stubs",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-11T17:52:00Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197809,
+    "pr_title": "Update httpx2 to 2.18.0",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-11T17:51:44Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197808,
+    "pr_title": "Update astral-sh/setup-uv action to v10.4.2",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-11T17:48:53Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197788,
+    "pr_title": "Bump asyncsleepiq to v1.9.2",
+    "author": "kbickar",
+    "merge_date": "2026-12-11T17:47:47Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197905,
+    "pr_title": "Update pnpm to 12.27.0",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-11T17:42:34Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197904,
+    "pr_title": "Update uv to 0.13.13",
+    "author": "renovate[bot]",
+    "merge_date": "2026-12-11T17:42:25Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197893,
+    "pr_title": "Bump frontend to 20261125.6",
+    "author": "bramkragten",
+    "merge_date": "2026-12-11T17:19:12Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "wendevlin"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197891,
+    "pr_title": "Bump aioshelly to 14.8.1",
+    "author": "thecode",
+    "merge_date": "2026-12-11T15:46:47Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "chemelli74"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197850,
+    "pr_title": "Fix devolo Home Network update test using deprecated constant",
+    "author": "thecode",
+    "merge_date": "2026-12-11T12:04:30Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "Shutgun",
+          "zweckj"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197834,
+    "pr_title": "Bump pysma to 1.1.16",
+    "author": "erwindouna",
+    "merge_date": "2026-12-11T11:00:03Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197817,
+    "pr_title": "Bump wiim to 0.4.2",
+    "author": "Linkplay2020",
+    "merge_date": "2026-12-11T10:56:07Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "thecode"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197825,
+    "pr_title": "Bump pyimouapi to 1.4.6",
+    "author": "Imou-OpenPlatform",
+    "merge_date": "2026-12-11T07:45:05Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "frenck"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197755,
+    "pr_title": "Fix Portainer update without container data",
+    "author": "erwindouna",
+    "merge_date": "2026-12-11T07:44:46Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "frenck"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197805,
+    "pr_title": "Start Dexcom reauth on account error during data update",
+    "author": "twiesing",
+    "merge_date": "2026-12-11T07:44:24Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "frenck"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197803,
+    "pr_title": "Fix capitalization of Gamerscore in Xbox integration",
+    "author": "tr4nt0r",
+    "merge_date": "2026-12-11T07:22:06Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "zweckj"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197753,
+    "pr_title": "Remove the internal ai_task constants instead of deprecating them",
+    "author": "epenet",
+    "merge_date": "2026-12-11T07:19:28Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "frenck"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197770,
+    "pr_title": "Deprecate the old weather constants",
+    "author": "epenet",
+    "merge_date": "2026-12-11T07:15:34Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197769,
+    "pr_title": "Deprecate the old water_heater constants",
+    "author": "epenet",
+    "merge_date": "2026-12-11T07:15:28Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197768,
+    "pr_title": "Deprecate the old valve constants",
+    "author": "epenet",
+    "merge_date": "2026-12-11T07:15:22Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197749,
+    "pr_title": "Deprecate the old switch constants",
+    "author": "epenet",
+    "merge_date": "2026-12-11T06:43:14Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "frenck"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197754,
+    "pr_title": "Remove the internal conversation constants instead of deprecating them",
+    "author": "epenet",
+    "merge_date": "2026-12-11T06:42:58Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "frenck"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197797,
+    "pr_title": "Bump aioswitcher to 6.8.1",
+    "author": "thecode",
+    "merge_date": "2026-12-11T06:41:07Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "frenck"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197759,
+    "pr_title": "Deprecate the old todo constants",
+    "author": "epenet",
+    "merge_date": "2026-12-11T06:04:33Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "chemelli74"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197813,
+    "pr_title": "Bump hass-nabucasa to 2.10.0",
+    "author": "balloobbot",
+    "merge_date": "2026-12-11T02:12:10Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "balloob"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197794,
+    "pr_title": "Bump mill-local to 0.8.1",
+    "author": "joostlek",
+    "merge_date": "2026-12-10T22:10:20Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "LaStrada",
+          "mib1185"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197773,
+    "pr_title": "Create UniFi port link speed sensors for ports without a link",
+    "author": "tkadauke",
+    "merge_date": "2026-12-10T20:41:43Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "Kane610"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197778,
+    "pr_title": "2026.12.2",
+    "author": "frenck",
+    "merge_date": "2026-12-10T20:27:07Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check Dockerfile",
+          "Check Dockerfile.dev",
+          "Check all requirements",
+          "Check hassfest",
+          "Check mypy",
+          "Check pylint",
+          "Check pylint on tests",
+          "Check script/hassfest/docker/Dockerfile",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197771,
+    "pr_title": "Deprecate the old zone constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:16:51Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197762,
+    "pr_title": "Deprecate the old vacuum constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:16:44Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197761,
+    "pr_title": "Deprecate the old update constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:16:35Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197760,
+    "pr_title": "Deprecate the old tts constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:16:26Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197758,
+    "pr_title": "Deprecate the old timer constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:16:18Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197752,
+    "pr_title": "Deprecate the old time constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:16:11Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197751,
+    "pr_title": "Deprecate the old text constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:16:02Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197748,
+    "pr_title": "Deprecate the old siren constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:15:55Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197747,
+    "pr_title": "Deprecate the old sensor constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T20:15:48Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197772,
+    "pr_title": "Use meteorjson as a drop-in replacement for orjson",
+    "author": "frenck",
+    "merge_date": "2026-12-10T19:08:31Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "bdraco",
+          "joostlek",
+          "jpbede",
+          "justanotherariel"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197743,
+    "pr_title": "Fix flaky ULID time test in test_core",
+    "author": "balloobbot",
+    "merge_date": "2026-12-10T18:22:36Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197745,
+    "pr_title": "Fix LaCrosse sensors receiving readings from other receivers",
+    "author": "emontnemery",
+    "merge_date": "2026-12-10T18:21:22Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197764,
+    "pr_title": "Bump aioamazondevices to 18.1.2",
+    "author": "chemelli74",
+    "merge_date": "2026-12-10T18:17:21Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "silamon"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197742,
+    "pr_title": "Deprecate the old select and input_select constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T17:18:03Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197741,
+    "pr_title": "Deprecate the old script constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T17:17:53Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197740,
+    "pr_title": "Deprecate the old schedule constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T17:17:46Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197739,
+    "pr_title": "Deprecate the old remote constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T17:17:38Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
+        ],
+        "changes_requested_by": []
+      },
+      "checks": {
+        "passed": true,
+        "basis": "required_checks",
+        "checked": [
+          "Check all requirements",
+          "Check hassfest",
+          "Collect information & changes data",
+          "ha-bot"
+        ],
+        "not_passed": []
+      }
+    }
+  },
+  {
+    "pr_number": 197738,
+    "pr_title": "Deprecate the old person constants",
+    "author": "epenet",
+    "merge_date": "2026-12-10T17:17:31Z",
+    "CR_Passed": true,
+    "CHECKS_PASSED": true,
+    "details": {
+      "review": {
+        "passed": true,
+        "approved_by": [
+          "joostlek"
         ],
         "changes_requested_by": []
       },
