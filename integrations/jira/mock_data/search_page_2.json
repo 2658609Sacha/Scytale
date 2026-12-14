@@ -1,0 +1,122 @@
+{
+  "issues": [
+    {
+      "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+      "id": "10004",
+      "self": "https://example.atlassian.net/rest/api/3/issue/10004",
+      "key": "DEMO-4",
+      "fields": {
+        "summary": "Login page times out, then shows \"unknown error\"",
+        "issuetype": {
+          "name": "Bug",
+          "subtask": false
+        },
+        "status": {
+          "name": "Won't Fix",
+          "statusCategory": {
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
+          }
+        },
+        "priority": {
+          "name": "Highest"
+        },
+        "assignee": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21a",
+          "accountId": "5b10a2844c20165700ede21a",
+          "displayName": "Amara Okafor",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "reporter": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21b",
+          "accountId": "5b10a2844c20165700ede21b",
+          "displayName": "Søren Ångström",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "created": "2026-02-27T16:20:00.000+0100",
+        "resolutiondate": "2026-03-03T10:20:00.000+0100"
+      }
+    },
+    {
+      "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+      "id": "10003",
+      "self": "https://example.atlassian.net/rest/api/3/issue/10003",
+      "key": "DEMO-3",
+      "fields": {
+        "summary": "Write onboarding guide",
+        "issuetype": {
+          "name": "Sub-task",
+          "subtask": true
+        },
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "assignee": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21b",
+          "accountId": "5b10a2844c20165700ede21b",
+          "displayName": "Søren Ångström",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "reporter": null,
+        "created": "2026-02-20T10:00:00.000+0000",
+        "resolutiondate": null
+      }
+    },
+    {
+      "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+      "id": "10002",
+      "self": "https://example.atlassian.net/rest/api/3/issue/10002",
+      "key": "DEMO-2",
+      "fields": {
+        "summary": "Set up continuous integration",
+        "issuetype": {
+          "name": "Task",
+          "subtask": false
+        },
+        "status": {
+          "name": "Done",
+          "statusCategory": {
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
+          }
+        },
+        "priority": {
+          "name": "High"
+        },
+        "assignee": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21a",
+          "accountId": "5b10a2844c20165700ede21a",
+          "displayName": "Amara Okafor",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "reporter": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21a",
+          "accountId": "5b10a2844c20165700ede21a",
+          "displayName": "Amara Okafor",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "created": "2026-02-15T00:30:00.000+0200",
+        "resolutiondate": "2026-02-28T00:30:00.000+0200"
+      }
+    }
+  ],
+  "isLast": true
+}

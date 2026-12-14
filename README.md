@@ -9,9 +9,13 @@ A Python script that pulls merged pull requests from a GitHub repository and rep
 
 By default it analyses `home-assistant/core`. The output is a CSV report.
 
+GitHub is the default data source. The same pipeline also supports [Jira Cloud tickets](#13-jira-integration), and is built so that [more sources can be added](#14-design).
+
 ---
 
 ## Contents
+
+[Quick start](#quick-start)
 
 1. [Prerequisites](#1-prerequisites)
 2. [Get the code](#2-get-the-code)
@@ -25,6 +29,55 @@ By default it analyses `home-assistant/core`. The output is a CSV report.
 10. [Assumptions and limitations](#10-assumptions-and-limitations)
 11. [Troubleshooting](#11-troubleshooting)
 12. [Project structure](#12-project-structure)
+13. [Jira integration](#13-jira-integration)
+14. [Design](#14-design)
+15. [Adding an integration with AI](#15-adding-an-integration-with-ai)
+16. [Tests](#16-tests)
+
+---
+
+## Quick start
+
+You need Python 3.9 or newer and Git. Run these one at a time.
+
+**Windows (PowerShell)**
+
+```powershell
+git clone -b ai-implementation https://github.com/2658609Sacha/Scytale.git
+cd Scytale
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Try it with sample Jira tickets: no account or token needed
+.\.venv\Scripts\python.exe main.py jira --mock
+
+# Run it on GitHub: first put your token in .env (sections 3 and 4)
+copy .env.example .env
+.\.venv\Scripts\python.exe main.py --max-prs 5 --output-dir output_test
+```
+
+**Mac / Linux**
+
+```bash
+git clone -b ai-implementation https://github.com/2658609Sacha/Scytale.git
+cd Scytale
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+
+# Try it with sample Jira tickets: no account or token needed
+.venv/bin/python main.py jira --mock
+
+# Run it on GitHub: first put your token in .env (sections 3 and 4)
+cp .env.example .env
+.venv/bin/python main.py --max-prs 5 --output-dir output_test
+```
+
+The reports are then in:
+
+- `output/jira/report/report.csv` for Jira
+- `output_test/report/report.csv` for GitHub
+
+The GitHub test uses its own folder so that it doesn't overwrite the sample report of 100 pull requests included in `output/`. For a full run into `output/`, leave out both options. The rest of this README explains each step in detail.
 
 ---
 
@@ -32,15 +85,17 @@ By default it analyses `home-assistant/core`. The output is a CSV report.
 
 - **Python 3.9 or newer.** Check with `python --version` (or `python3 --version`).
 - **Git**, to clone the repository.
-- A **GitHub account**, to create a personal access token.
+- A **GitHub account**, to create a personal access token. Not needed for the Jira sample data.
 - An internet connection.
 
 ## 2. Get the code
 
 ```bash
-git clone https://github.com/2658609Sacha/Scytale.git
+git clone -b ai-implementation https://github.com/2658609Sacha/Scytale.git
 cd Scytale
 ```
+
+The `ai-implementation` branch contains the version described here, with Jira support. The `main` branch has the original, GitHub-only version.
 
 ## 3. Create a GitHub personal access token (PAT)
 
@@ -84,7 +139,7 @@ The token is read from an environment variable called `GITHUB_TOKEN`, loaded fro
 
 ## 5. Install dependencies
 
-The only third-party packages are `requests` and `python-dotenv` (listed in `requirements.txt`). Using a virtual environment is recommended.
+The script needs only `requests` and `python-dotenv`. `requirements.txt` also installs `pytest`, for the [tests](#16-tests). Parquet reports need two optional packages: `pip install pandas pyarrow`. Using a virtual environment is recommended.
 
 ```bash
 # Create a virtual environment
@@ -109,14 +164,18 @@ From the project root:
 python main.py
 ```
 
+This is short for `python main.py github`. Every command below works with or without the word `github`.
+
 This runs two steps, in order:
 
 1. **Extract:** fetches merged PRs from GitHub, plus each PR's reviews, check runs, commit statuses and the repository's required checks. Raw JSON is saved under `output/extract/`.
-2. **Transform:** evaluates each PR and writes the detailed results and the final CSV report.
+2. **Transform:** evaluates each PR and writes the detailed results and the final report.
 
 By default it processes the first **50** merged PRs of `home-assistant/core`. Progress is logged to the terminal.
 
 ### Command-line options
+
+`--output-dir`, `--format` and `--skip-extract` work for every source. The others are specific to GitHub. Run `python main.py github --help` to see them in the terminal.
 
 | Option | Default | Description |
 |---|---|---|
@@ -124,6 +183,7 @@ By default it processes the first **50** merged PRs of `home-assistant/core`. Pr
 | `--repo` | `core` | Repository name |
 | `--max-prs` | `50` | Maximum number of merged PRs to process |
 | `--output-dir` | `output` | Folder where all outputs are written |
+| `--format` | `csv` | Report format: `csv` or `parquet` |
 | `--skip-extract` | off | Skip the GitHub calls and re-run only the transform step on existing extract data |
 
 Examples:
@@ -157,7 +217,7 @@ Each repository's saved PR files live in their own folder (`output/extract/prs/<
 python main.py --owner <org-or-user> --repo <repo-name> --output-dir output_<repo-name>
 ```
 
-**Changing the review or check rules:** edit `transform.py`, then run `python main.py --skip-extract` to rebuild the report instantly without calling GitHub.
+**Changing the review or check rules:** edit `integrations/github/transform.py`, then run `python main.py --skip-extract` to rebuild the report instantly without calling GitHub.
 
 ## 8. Output files
 
@@ -171,8 +231,10 @@ output/
 ├── transform/
 │   └── transform.json      # report rows plus the reasoning (who approved, which checks failed)
 └── report/
-    └── report.csv          # the final report
+    └── report.csv          # the final report (report.parquet with --format parquet)
 ```
+
+These are the GitHub files. Other sources write the same structure to their own subfolder, such as `output/jira/`, so they never overwrite each other.
 
 ### `report.csv` columns
 
@@ -203,11 +265,11 @@ For the reason behind any individual result, look up the PR in `output/transform
 
 - The list of **required** checks is read from the repository's rulesets for the PR's base branch.
 - Checks are evaluated on the PR's **head commit** (the last commit on the PR branch, which is what CI ran on before the merge). The merge commit isn't used because squash merges create a new commit that CI never ran on.
-- A required check passes if **either** a check run with that exact name has completed with conclusion `success`, **or** a commit status with that exact name is `success`. Both are checked because GitHub has two separate mechanisms for reporting CI results.
+- A required check passes if **either** a check run with that exact name has completed with conclusion `success`, `skipped` or `neutral`, **or** a commit status with that exact name is `success`. Both are checked because GitHub has two separate mechanisms for reporting CI results. `skipped` and `neutral` count because GitHub itself lets a PR merge when a required check ends that way.
 - If a check was re-run, the most recent run is used.
 - A required check that never reported counts as **not passed**.
 - The PR **passes** only if **every** required check passed.
-- **Fallback:** if the required checks can't be read for a repository (for example, it uses no rulesets or the settings aren't public), every check run and status that exists must have succeeded, and at least one must exist. `transform.json` records which basis was used for each PR (`required_checks` or `all_checks_fallback`).
+- **Fallback:** if the required checks can't be read for a repository (for example, it uses no rulesets or the settings aren't public), every check run and status that exists must have succeeded, and at least one must exist. Here only `success` counts, because nothing shows that a skipped check was optional. `transform.json` records which basis was used for each PR (`required_checks` or `all_checks_fallback`).
 
 ## 10. Assumptions and limitations
 
@@ -215,7 +277,7 @@ For the reason behind any individual result, look up the PR in `output/transform
 - **Runtime scales with PR count.** Each PR needs several sequential API requests, so larger runs are slow. A 500-PR run took over an hour in testing, which is why the default is 50. API rate limits (5,000 requests per hour with a token) were not the bottleneck.
 - **Rules reflect today, not the merge date.** Required checks and review settings are read as they are now. A PR merged under an older ruleset is judged against today's.
 - **Check matching is by name only.** The app that reported a check isn't verified.
-- **Only `success` counts as a passing check run.** `skipped` and `neutral` conclusions are treated as not passed.
+- **A skipped required check counts as passed.** This matches GitHub's merge rules, but it means the check didn't actually run on that PR.
 - **Reviewer comparison uses the PR opener.** The "author" is whoever opened the PR, not anyone who later pushed commits to the branch.
 - **Failed fetches are skipped.** If data for a PR can't be fetched, it is logged, listed in `failed_prs.json` and left out of the report. Re-running retries it.
 - **Saved PR data is never refreshed automatically.** Once a PR's file exists it is reused on later runs (see [section 7](#7-generating-a-new-report) to refresh).
@@ -233,11 +295,13 @@ For the reason behind any individual result, look up the PR in `output/transform
 | Problem | Likely cause and fix |
 |---|---|
 | `ModuleNotFoundError` | Dependencies aren't installed, or the virtual environment isn't active. Activate it and run `pip install -r requirements.txt`. |
-| `ValueError: No GitHub token provided` | `.env` is missing, is in the wrong folder (it must be in the project root), or the variable isn't named `GITHUB_TOKEN`. |
+| `ValueError: No GitHub token provided` | `.env` is missing, is in the wrong folder (it must be in the project root), the file wasn't saved, or the variable isn't named `GITHUB_TOKEN`. |
+| PowerShell says running scripts is disabled when you activate `.venv` | Skip activation and use `.\.venv\Scripts\python.exe` in place of `python`, as in the [quick start](#quick-start). |
 | `401 Unauthorized` | The token is wrong, expired or has a stray space or quote. Re-copy it or generate a new one. |
 | `403 Forbidden` on check runs | Your fine-grained token may not be accepted for that endpoint. Use a classic token with no scopes (see [section 3](#3-create-a-github-personal-access-token-pat)). |
-| `0 ok, N failed` in the log | Open `output/extract/failed_prs.json` and read the errors. |
-| `ImportError: cannot import name 'run_transform'` | `transform.py` is empty, incomplete or an old version. Make sure the full file is in place. |
+| `0 PRs ok, N failed` in the log | Open `output/extract/failed_prs.json` and read the errors. |
+| `ImportError: Parquet output needs two optional packages` | Run `pip install pandas pyarrow`, or leave out `--format parquet`. |
+| `ValueError: Missing Jira credentials` | Add the variables it names to `.env` (see [section 13](#13-jira-integration)), or use `--mock`. |
 | `... not found. Run once without --skip-extract first.` | There is no extract data yet. Run `python main.py` without the flag. |
 | Script pauses with "Rate limited. Sleeping..." | Normal. It waits for GitHub's limit to reset, then continues. |
 | `python` not recognised | Try `python3` (Mac / Linux) or `py` (Windows). |
@@ -246,13 +310,106 @@ For the reason behind any individual result, look up the PR in `output/transform
 
 ```
 .
-├── main.py             # entry point: runs extract, then transform
-├── extract.py          # fetches raw PR data from the GitHub REST API
-├── transform.py        # evaluates reviews and checks, writes the report
-├── utils.py            # shared JSON helpers
+├── main.py             # entry point: one subcommand per source, runs extract then transform
+├── extract.py          # BaseExtractor: retries, rate limits, resume, saving raw JSON
+├── transform.py        # BaseTransformer: skips malformed records, sorts, writes the report
+├── utils.py            # JSON, CSV and Parquet helpers
+├── integrations/
+│   ├── __init__.py     # REGISTRY of sources
+│   ├── mock.py         # fake HTTP session for --mock and the tests
+│   ├── github/         # extract.py and transform.py for GitHub
+│   └── jira/           # extract.py, transform.py, mock.py and mock_data/ for Jira
 ├── ai_utils/           # AI tool resources (markdown)
+├── tests/              # pytest tests, no network needed
+├── pytest.ini          # test settings
 ├── requirements.txt    # Python dependencies
-├── .env.example        # template for your token (copy to .env)
-├── .gitignore          # keeps .env out of version control
+├── .env.example        # template for your credentials (copy to .env)
+├── .gitignore          # keeps .env and caches out of version control
 └── output/             # generated outputs (see section 8)
 ```
+
+## 13. Jira integration
+
+Lists the tickets of one Jira Cloud project and reports their status and how long they took to resolve.
+
+### Try it without a Jira account
+
+```bash
+python main.py jira --mock
+```
+
+This uses sample responses from `integrations/jira/mock_data/`. The first request is deliberately rate limited, so expect one "Rate limited" message.
+
+### Use a real Jira site
+
+1. Create an API token at <https://id.atlassian.com/manage-profile/security/api-tokens>.
+2. Add these to `.env`:
+
+   ```
+   JIRA_BASE_URL=https://your-site.atlassian.net
+   JIRA_EMAIL=you@example.com
+   JIRA_API_TOKEN=your_jira_api_token
+   ```
+
+3. Run it with your project's key (the letters before the number in `ABC-123`):
+
+   ```bash
+   python main.py jira --project ABC
+   ```
+
+| Option | Default | Description |
+|---|---|---|
+| `--project` | none | Project key. Required unless `--jql` or `--mock` is given |
+| `--jql` | `project = "<KEY>" ORDER BY created DESC` | Custom query. It needs at least one restriction, because Jira rejects a query with only `ORDER BY` |
+| `--max-issues` | `50` | Maximum number of tickets to fetch |
+| `--mock` | off | Use the sample data |
+
+### Output
+
+Files are written to `output/jira/`, laid out as in [section 8](#8-output-files). The raw files are `issues.json`, `failed_issues.json` and `issues/<project>/<key>.json`.
+
+| Column | Meaning |
+|---|---|
+| `issue_key` | Ticket key, e.g. `ABC-123` |
+| `summary` | Ticket title |
+| `issue_type`, `status`, `priority` | Names as shown in Jira. `priority` is empty if not set |
+| `assignee` | Display name, or `Unassigned` |
+| `reporter` | Display name, empty if not set |
+| `created`, `resolved` | UTC, ISO 8601. `resolved` is empty for open tickets |
+| `resolution_days` | Days from created to resolved, empty for open tickets |
+| `IS_DONE` | `True` if the status belongs to Jira's "Done" category, whatever the status is called |
+
+Unlike merged PRs, tickets keep changing, so every run fetches them again instead of reusing saved files.
+
+This integration has been tested only against the sample data, not against a live Jira site.
+
+## 14. Design
+
+Two abstract base classes hold everything that is the same for every API:
+
+- **`BaseExtractor`** (`extract.py`) sends requests with retries and rate-limit waits, saves one raw file per item, resumes, and records failures.
+- **`BaseTransformer`** (`transform.py`) skips malformed records, sorts the rows, and writes the JSON and the report.
+
+Each integration subclasses both and supplies only what differs: how to log in, how the API pages, what to fetch, and how a record becomes a row. `REGISTRY` in `integrations/__init__.py` lists the sources, and `main.py` builds a subcommand for each, so adding a source doesn't change the shared code.
+
+GitHub writes straight into `output/` because it came first and its paths are documented. Every other source gets `output/<source>/`.
+
+The full contract of each method is in [ai_utils/ARCHITECTURE.md](ai_utils/ARCHITECTURE.md).
+
+## 15. Adding an integration with AI
+
+`ai_utils/` contains a prompt command that guides an AI coding agent through building another integration. In Claude Code, copy `ai_utils/commands/add-integration.md` to `.claude/commands/`, then run:
+
+```
+/add-integration zendesk
+```
+
+See [ai_utils/README.md](ai_utils/README.md) for setup and for use with other agents.
+
+## 16. Tests
+
+```bash
+python -m pytest -q
+```
+
+The tests use fake APIs, so they need no network, token or Jira account. The Parquet test is skipped if pandas or pyarrow isn't installed.

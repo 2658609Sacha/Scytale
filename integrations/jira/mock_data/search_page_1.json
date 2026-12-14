@@ -1,0 +1,162 @@
+{
+  "issues": [
+    {
+      "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+      "id": "10008",
+      "self": "https://example.atlassian.net/rest/api/3/issue/10008",
+      "key": "DEMO-8",
+      "fields": {
+        "summary": "Export fails for customer names like “Zoë Müller” 🚀",
+        "issuetype": {
+          "name": "Bug",
+          "subtask": false
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        },
+        "priority": {
+          "name": "High"
+        },
+        "assignee": null,
+        "reporter": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21c",
+          "accountId": "5b10a2844c20165700ede21c",
+          "displayName": "Priya Nair",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "created": "2026-03-12T09:15:30.000+0200",
+        "resolutiondate": null
+      }
+    },
+    {
+      "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+      "id": "10007",
+      "self": "https://example.atlassian.net/rest/api/3/issue/10007",
+      "key": "DEMO-7",
+      "fields": {
+        "summary": "Add single sign-on to the admin portal",
+        "issuetype": {
+          "name": "Story",
+          "subtask": false
+        },
+        "status": {
+          "name": "In Review",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "assignee": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21a",
+          "accountId": "5b10a2844c20165700ede21a",
+          "displayName": "Amara Okafor",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "reporter": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21b",
+          "accountId": "5b10a2844c20165700ede21b",
+          "displayName": "Søren Ångström",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "created": "2026-03-10T14:02:11.000+0200",
+        "resolutiondate": null
+      }
+    },
+    {
+      "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+      "id": "10006",
+      "self": "https://example.atlassian.net/rest/api/3/issue/10006",
+      "key": "DEMO-6",
+      "fields": {
+        "summary": "Rotate the staging API keys",
+        "issuetype": {
+          "name": "Task",
+          "subtask": false
+        },
+        "status": {
+          "name": "Done",
+          "statusCategory": {
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
+          }
+        },
+        "priority": null,
+        "assignee": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21b",
+          "accountId": "5b10a2844c20165700ede21b",
+          "displayName": "Søren Ångström",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "reporter": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21a",
+          "accountId": "5b10a2844c20165700ede21a",
+          "displayName": "Amara Okafor",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "created": "2026-03-08T23:45:00.000-0500",
+        "resolutiondate": "2026-03-10T11:45:00.000-0500"
+      }
+    },
+    {
+      "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+      "id": "10005",
+      "self": "https://example.atlassian.net/rest/api/3/issue/10005",
+      "key": "DEMO-5",
+      "fields": {
+        "summary": "支払いページの翻訳を更新する",
+        "issuetype": {
+          "name": "Task",
+          "subtask": false
+        },
+        "status": {
+          "name": "Released",
+          "statusCategory": {
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
+          }
+        },
+        "priority": {
+          "name": "Low"
+        },
+        "assignee": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21c",
+          "accountId": "5b10a2844c20165700ede21c",
+          "displayName": "Priya Nair",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "reporter": {
+          "self": "https://example.atlassian.net/rest/api/3/user?accountId=5b10a2844c20165700ede21c",
+          "accountId": "5b10a2844c20165700ede21c",
+          "displayName": "Priya Nair",
+          "active": true,
+          "accountType": "atlassian"
+        },
+        "created": "2026-03-05T08:00:00.000+0000",
+        "resolutiondate": "2026-03-05T20:00:00.000+0000"
+      }
+    }
+  ],
+  "nextPageToken": "mock-page-2",
+  "isLast": false
+}

@@ -1,2 +1,9 @@
 requests
 python-dotenv
+
+# Tests only
+pytest
+
+# Optional, only for --format parquet. Uncomment, or run: pip install pandas pyarrow
+# pandas
+# pyarrow
